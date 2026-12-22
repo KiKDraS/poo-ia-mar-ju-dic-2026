@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Saludo en JavaScript</title>
+</head>
+
+<body>
+    <label for="nombre">¿Cuál es tu nombre?</label>
+    <input type="text" id="nombre" placeholder="Escribe tu nombre">
+    <button onclick="saludar()">Saludar</button>
+
+    <p id="mensaje"></p>
+
+    <script>
+        function saludar() {
+            const nombre = document.getElementById("nombre").value;
+            document.getElementById("mensaje").textContent = `¡Hola, ${nombre}! Bienvenido.`;
+        }
+
+        console.log("Hola Mundo!");
+    </script>
+</body>
+
+</html>
